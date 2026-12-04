@@ -1,0 +1,1333 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>摸他的小帐篷_萌宠与户外帐篷生活视频_治愈系宠物日常记录</title>
+<meta name="description" content="摸他的小帐篷官网——专注萌宠与户外帐篷生活的原创视频品牌，记录猫咪、狗狗与帐篷里的治愈日常，汇聚优质创作者，打造真实、温暖的宠物内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233f6b4f'/%3E%3Cpath d='M32 12L12 48h40z' fill='%23f2e6c9'/%3E%3Cpath d='M32 24l-9 20h18z' fill='%23d97a45'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#22281f;
+  --ink-soft:#4b5445;
+  --green:#3f6b4f;
+  --green-deep:#2c4d38;
+  --moss:#7d9a68;
+  --sand:#efe6d3;
+  --sand-2:#f7f2e6;
+  --clay:#c96a3d;
+  --clay-soft:#e8a67e;
+  --line:#d9d1bd;
+  --white:#fffdf8;
+  --shadow:0 10px 30px rgba(44,77,56,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--sand-2);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92%);margin:0 auto}
+section[id],div[id]{scroll-margin-top:118px}
+
+/* ===== 公告条 ===== */
+.announce{
+  background:linear-gradient(90deg,var(--green-deep),var(--green));
+  color:#eef3e6;
+  font-size:13.5px;
+  letter-spacing:.02em;
+}
+.announce .wrap{
+  display:flex;align-items:center;gap:12px;
+  padding:9px 0;flex-wrap:wrap;
+}
+.announce .tag{
+  background:var(--clay);color:#fff;border-radius:999px;
+  padding:1px 10px;font-size:12px;font-weight:600;white-space:nowrap;
+}
+.announce span.ti{opacity:.92}
+.announce a{color:#ffe0c9;font-weight:600;margin-left:auto;white-space:nowrap}
+.announce a:hover{text-decoration:underline}
+
+/* ===== 页头 ===== */
+.header-host{position:sticky;top:0;z-index:60}
+.site-header{
+  background:rgba(247,242,230,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 14px rgba(44,77,56,.06);
+}
+.hd-inner{
+  display:flex;align-items:center;gap:20px;
+  padding:12px 0;
+}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.brand .logo{
+  width:42px;height:42px;border-radius:12px;
+  background:var(--green);display:grid;place-items:center;flex-shrink:0;
+}
+.brand .logo svg{width:26px;height:26px}
+.brand b{font-size:19px;letter-spacing:.03em;color:var(--green-deep);display:block;line-height:1.2}
+.brand small{font-size:11px;color:var(--ink-soft);letter-spacing:.12em;display:block}
+nav.main-nav{margin-left:8px}
+nav.main-nav ul{display:flex;gap:4px;list-style:none;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:7px 12px;border-radius:999px;
+  font-size:14.5px;color:var(--ink-soft);transition:.2s;
+}
+nav.main-nav a:hover{background:#e4ecd9;color:var(--green-deep)}
+.hd-tools{display:flex;align-items:center;gap:10px;margin-left:auto}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  background:var(--white);border:1px solid var(--line);
+  border-radius:999px;padding:5px 6px 5px 14px;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;
+  font-size:14px;width:150px;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--green);color:#fff;
+  border-radius:999px;padding:6px 14px;font-size:13.5px;transition:.2s;
+}
+.search-box button:hover{background:var(--green-deep)}
+.btn-slim{
+  border:1px solid var(--green);color:var(--green-deep);
+  background:transparent;border-radius:999px;padding:7px 16px;
+  font-size:14px;font-weight:600;transition:.2s;white-space:nowrap;
+}
+.btn-slim:hover{background:var(--green);color:#fff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  border-radius:10px;padding:8px 11px;font-size:16px;line-height:1;
+  color:var(--green-deep);
+}
+.search-feedback{
+  font-size:13px;color:var(--clay);min-height:20px;
+  text-align:right;padding:0 0 6px;
+}
+
+/* ===== 首屏 ===== */
+.hero{padding:48px 0 20px}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr);
+  gap:44px;align-items:center;
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:.16em;font-weight:700;
+  color:var(--clay);background:#fbe9dc;
+  border:1px solid #f0cdb5;border-radius:999px;
+  padding:4px 14px;margin-bottom:18px;
+}
+h1{
+  font-size:clamp(30px,3.6vw,46px);
+  line-height:1.25;letter-spacing:.02em;
+  color:var(--green-deep);margin-bottom:16px;
+}
+h1 em{font-style:normal;color:var(--clay)}
+.hero-lead{
+  font-size:16.5px;color:var(--ink-soft);margin-bottom:14px;
+}
+.hero-intro{
+  font-size:15px;color:var(--ink-soft);
+  background:rgba(255,253,248,.7);
+  border-left:3px solid var(--moss);
+  padding:12px 16px;border-radius:0 10px 10px 0;
+  margin-bottom:22px;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;margin-bottom:24px;
+}
+.stat{
+  background:var(--white);border:1px solid var(--line);
+  border-radius:14px;padding:12px 8px;text-align:center;
+  box-shadow:var(--shadow);
+}
+.stat b{
+  display:block;font-size:22px;color:var(--green-deep);
+  letter-spacing:.01em;line-height:1.3;
+}
+.stat span{font-size:12.5px;color:var(--ink-soft)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-solid{
+  background:var(--green);color:#fff;border:none;
+  border-radius:999px;padding:11px 26px;font-size:15px;font-weight:600;
+  transition:.2s;box-shadow:0 6px 16px rgba(63,107,79,.28);
+}
+.btn-solid:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-ghost{
+  background:var(--white);color:var(--green-deep);
+  border:1px solid var(--green);border-radius:999px;
+  padding:11px 24px;font-size:15px;font-weight:600;transition:.2s;
+}
+.btn-ghost:hover{background:#e9f0e0}
+.hero-visual{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:0 24px 50px rgba(44,77,56,.20);
+  border:1px solid var(--line);
+  background:var(--sand);
+}
+.hero-visual img{width:100%;height:auto;aspect-ratio:10/9;object-fit:cover}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;
+  background:rgba(34,40,31,.82);color:#f4efe0;
+  border-radius:12px;padding:9px 15px;font-size:13px;
+  display:flex;align-items:center;gap:9px;backdrop-filter:blur(4px);
+}
+.hero-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--clay-soft)}
+
+/* ===== 通用区块 ===== */
+.sec{padding:56px 0}
+.sec-head{margin-bottom:30px;display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.sec-head .t{flex:1;min-width:240px}
+h2{
+  font-size:clamp(23px,2.4vw,30px);
+  color:var(--green-deep);letter-spacing:.02em;line-height:1.35;
+  display:flex;align-items:center;gap:12px;
+}
+h2::before{
+  content:"";width:6px;height:26px;border-radius:4px;
+  background:linear-gradient(var(--clay),var(--clay-soft));flex-shrink:0;
+}
+.sec-head p{font-size:14.5px;color:var(--ink-soft);margin-top:6px;padding-left:18px}
+.sec-head .more{
+  font-size:14px;color:var(--clay);font-weight:600;white-space:nowrap;
+}
+.sec-head .more:hover{text-decoration:underline}
+
+/* 关键词解析 */
+.analysis{
+  background:linear-gradient(180deg,#fffdf8,#f3f6ec);
+  border:1px solid var(--line);border-radius:22px;
+  padding:34px clamp(18px,3.4vw,44px);
+  box-shadow:var(--shadow);
+}
+.analysis h3{
+  font-size:19px;color:var(--green-deep);margin:22px 0 10px;
+  display:flex;align-items:center;gap:9px;
+}
+.analysis h3::before{
+  content:attr(data-n);
+  display:inline-grid;place-items:center;
+  width:26px;height:26px;border-radius:8px;flex-shrink:0;
+  background:var(--moss);color:#fff;font-size:13px;font-weight:700;
+}
+.analysis p{color:var(--ink-soft);font-size:15px;margin-bottom:12px}
+.analysis p strong{color:var(--green-deep)}
+
+/* ===== 焦点内容 ===== */
+.focus-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);gap:26px}
+.card{
+  background:var(--white);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(44,77,56,.14)}
+.focus-main .thumb{position:relative;overflow:hidden}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.focus-main:hover img{transform:scale(1.04)}
+.badge-play{
+  position:absolute;top:14px;left:14px;z-index:2;
+  background:rgba(34,40,31,.8);color:#fff;font-size:12.5px;
+  padding:4px 12px;border-radius:999px;display:flex;align-items:center;gap:6px;
+  backdrop-filter:blur(3px);
+}
+.badge-play::before{
+  content:"";width:0;height:0;border-left:8px solid #fff;
+  border-top:5px solid transparent;border-bottom:5px solid transparent;
+}
+.card-body{padding:18px 20px 20px}
+.card-body h3{font-size:18.5px;color:var(--green-deep);margin-bottom:8px;line-height:1.5}
+.card-body p{font-size:14px;color:var(--ink-soft);margin-bottom:12px}
+.meta-line{
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  font-size:12.5px;color:#7b846f;margin-bottom:14px;
+}
+.tag{
+  display:inline-block;background:#eaf1e0;color:var(--green-deep);
+  border-radius:999px;padding:2px 11px;font-size:12px;font-weight:600;
+}
+.tag.clay{background:#fbe9dc;color:var(--clay)}
+.actions{display:flex;gap:9px;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:var(--white);
+  border-radius:999px;padding:5px 13px;font-size:13px;
+  color:var(--ink-soft);transition:.2s;display:inline-flex;align-items:center;gap:5px;
+}
+.act:hover{border-color:var(--green);color:var(--green-deep);background:#f0f5e9}
+.act.on{background:#fbe9dc;border-color:var(--clay-soft);color:var(--clay);font-weight:600}
+
+/* 视频文字列表 */
+.vlist{list-style:none;display:flex;flex-direction:column;gap:14px}
+.vitem{
+  background:var(--white);border:1px solid var(--line);
+  border-radius:14px;padding:15px 17px;transition:.25s;
+}
+.vitem:hover{border-color:var(--moss);box-shadow:0 10px 24px rgba(44,77,56,.10)}
+.vitem h3{font-size:15.5px;color:var(--green-deep);margin-bottom:5px;line-height:1.5}
+.vitem .desc{font-size:13.5px;color:var(--ink-soft);margin-bottom:9px}
+.vitem .meta-line{margin-bottom:9px}
+
+/* ===== 专题/企划 ===== */
+.feature-sec{background:#eef2e5;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.feature{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;display:flex;flex-direction:column;gap:0;transition:.25s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ft-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.feature h3{font-size:17px;color:var(--green-deep)}
+.status{font-size:11.5px;border-radius:999px;padding:2px 10px;font-weight:700;white-space:nowrap}
+.status.live{background:#e2efd8;color:var(--green-deep)}
+.status.plan{background:#fbe9dc;color:var(--clay)}
+.feature p{font-size:13.8px;color:var(--ink-soft);margin-bottom:12px}
+.feature ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.feature li{
+  font-size:13.3px;color:var(--ink-soft);padding-left:16px;position:relative;
+}
+.feature li::before{
+  content:"";position:absolute;left:0;top:9px;width:6px;height:6px;
+  border-radius:50%;background:var(--clay-soft);
+}
+.feature img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:12px}
+
+/* ===== 作者矩阵 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author{
+  display:flex;gap:15px;background:var(--white);
+  border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+  transition:.25s;
+}
+.author:hover{box-shadow:var(--shadow);border-color:var(--moss)}
+.avatar{
+  width:62px;height:62px;border-radius:50%;flex-shrink:0;
+  display:grid;place-items:center;font-weight:800;font-size:22px;
+  color:#fff;letter-spacing:.02em;
+}
+.av1{background:linear-gradient(135deg,#3f6b4f,#7d9a68)}
+.av2{background:linear-gradient(135deg,#c96a3d,#e8a67e)}
+.av3{background:linear-gradient(135deg,#5a6e8c,#95a9c2)}
+.av4{background:linear-gradient(135deg,#8a5c74,#c99cb0)}
+.author .info{min-width:0}
+.author h3{font-size:16.5px;color:var(--green-deep);margin-bottom:3px}
+.author .field{font-size:12.5px;color:var(--clay);font-weight:600;margin-bottom:6px}
+.author p{font-size:13.3px;color:var(--ink-soft);margin-bottom:8px}
+.author .nums{font-size:12px;color:#7b846f;display:flex;gap:12px;flex-wrap:wrap}
+.author .link-author{
+  border:none;background:none;color:var(--green);font-size:13px;
+  font-weight:600;padding:0;margin-top:8px;
+}
+.author .link-author:hover{text-decoration:underline}
+
+/* ===== 评价 ===== */
+.reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.review{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:16px 18px;display:flex;flex-direction:column;gap:8px;
+}
+.review q{font-size:14px;color:var(--ink);font-style:normal;line-height:1.7}
+.review q::before{content:"“";color:var(--clay-soft);font-size:20px;font-weight:700;margin-right:2px}
+.review .who{font-size:12.5px;color:#7b846f;display:flex;align-items:center;gap:8px}
+.review .who i{
+  display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;
+  background:#eaf1e0;color:var(--green-deep);font-size:11.5px;font-style:normal;font-weight:700;
+}
+.stars{color:var(--clay);font-size:12.5px;letter-spacing:1px}
+
+/* ===== 品牌故事时间线 ===== */
+.story-wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:36px;align-items:start}
+.story-visual img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.timeline{list-style:none;position:relative;padding-left:26px}
+.timeline::before{
+  content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--moss),var(--clay-soft));
+}
+.timeline li{position:relative;padding-bottom:22px}
+.timeline li::before{
+  content:"";position:absolute;left:-26px;top:7px;width:14px;height:14px;
+  border-radius:50%;background:var(--white);border:3px solid var(--green);
+}
+.timeline b{color:var(--clay);font-size:13px;letter-spacing:.05em;display:block}
+.timeline h3{font-size:16.5px;color:var(--green-deep);margin:3px 0 5px}
+.timeline p{font-size:13.8px;color:var(--ink-soft)}
+
+/* ===== 榜单 ===== */
+.board-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.board{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;display:flex;flex-direction:column;
+}
+.board h3{
+  font-size:16.5px;color:var(--green-deep);margin-bottom:14px;
+  display:flex;align-items:center;gap:8px;
+}
+.board h3 .ico{
+  width:24px;height:24px;border-radius:7px;display:grid;place-items:center;
+  background:var(--sand);font-size:13px;
+}
+.board ol{list-style:none;display:flex;flex-direction:column;gap:11px}
+.board ol li{display:flex;gap:10px;font-size:13.6px;color:var(--ink-soft);align-items:baseline}
+.board ol .rank{
+  flex-shrink:0;width:20px;height:20px;border-radius:6px;display:grid;place-items:center;
+  font-size:12px;font-weight:700;background:#eef2e5;color:var(--green-deep);
+}
+.board ol li:nth-child(1) .rank{background:var(--clay);color:#fff}
+.board ol li:nth-child(2) .rank{background:var(--clay-soft);color:#fff}
+.board ol li:nth-child(3) .rank{background:var(--moss);color:#fff}
+.board .bx{font-size:11.5px;color:#8b937f;margin-left:auto;white-space:nowrap}
+
+/* ===== 企业动态 + 合作 ===== */
+.split{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);gap:30px;align-items:start}
+.news-list{list-style:none;display:flex;flex-direction:column;gap:0}
+.news-list li{
+  display:flex;gap:16px;padding:15px 0;border-bottom:1px dashed var(--line);
+  align-items:baseline;
+}
+.news-list li:last-child{border-bottom:none}
+.news-list time{font-size:12.5px;color:var(--clay);font-weight:600;white-space:nowrap;flex-shrink:0}
+.news-list .nt{font-size:14.5px;color:var(--ink);line-height:1.6}
+.news-list .nt small{display:block;font-size:12.8px;color:#7b846f;font-weight:400;margin-top:2px}
+.partner-box{
+  background:var(--green-deep);color:#e9efdf;border-radius:20px;padding:26px 24px;
+}
+.partner-box h3{font-size:17px;color:#fff;margin-bottom:6px}
+.partner-box p{font-size:13.4px;color:#c4d2b6;margin-bottom:16px}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.partner{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.16);
+  border-radius:11px;padding:10px 8px;text-align:center;font-size:13px;
+  color:#f2f6e8;letter-spacing:.03em;
+}
+
+/* ===== FAQ ===== */
+.faq-sec{background:#eef2e5;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.faq-list{display:flex;flex-direction:column;gap:12px;max-width:880px}
+details.faq{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:0 18px;transition:.2s;
+}
+details.faq[open]{border-color:var(--moss);box-shadow:var(--shadow)}
+details.faq summary{
+  list-style:none;cursor:pointer;padding:14px 0;font-size:15px;
+  font-weight:600;color:var(--green-deep);display:flex;align-items:center;gap:10px;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";margin-left:auto;font-size:19px;color:var(--clay);font-weight:400;
+  transition:transform .2s;
+}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{font-size:14px;color:var(--ink-soft);padding:0 0 16px 26px}
+
+/* ===== 页脚 ===== */
+footer{background:var(--green-deep);color:#cbd8bd;padding:48px 0 26px;margin-top:0}
+.ft-grid{display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2fr));gap:32px;margin-bottom:32px}
+.ft-brand b{color:#fff;font-size:19px;letter-spacing:.03em;display:block;margin-bottom:8px}
+.ft-brand p{font-size:13.4px;line-height:1.9;color:#b4c6a4;max-width:340px}
+.ft-col h4{color:#f2f6e8;font-size:14.5px;margin-bottom:12px;letter-spacing:.05em}
+.ft-col ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.ft-col a{font-size:13.4px;color:#b4c6a4;transition:.2s}
+.ft-col a:hover{color:#fff}
+.ft-bottom{
+  border-top:1px solid rgba(255,255,255,.14);padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12.5px;color:#9fb392;
+}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:rgba(34,40,31,.94);color:#f7f2e6;border-radius:999px;
+  padding:10px 22px;font-size:14px;z-index:200;opacity:0;
+  pointer-events:none;transition:.28s;backdrop-filter:blur(4px);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 弹窗 ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(28,36,26,.55);
+  display:none;place-items:center;z-index:180;padding:20px;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--white);border-radius:20px;max-width:520px;width:100%;
+  padding:26px 26px 22px;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:19px;color:var(--green-deep);margin-bottom:6px}
+.modal .sub{font-size:13.4px;color:var(--ink-soft);margin-bottom:16px}
+.modal label{display:block;font-size:13px;color:var(--ink-soft);margin-bottom:10px}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;
+  padding:9px 12px;font-size:14px;font-family:inherit;margin-top:5px;
+  background:var(--sand-2);color:var(--ink);outline:none;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--moss)}
+.modal textarea{resize:vertical;min-height:90px}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:22px;bottom:26px;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--green);color:#fff;font-size:18px;
+  box-shadow:0 10px 24px rgba(44,77,56,.34);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--green-deep)}
+
+/* 响应式 */
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero-visual{order:-1}
+  .focus-grid{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .author-grid{grid-template-columns:1fr}
+  .reviews{grid-template-columns:1fr}
+  .story-wrap{grid-template-columns:1fr}
+  .story-visual img{aspect-ratio:16/9}
+  .board-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .ft-grid{grid-template-columns:1fr 1fr}
+  nav.main-nav{
+    display:none;width:100%;order:9;
+    border-top:1px solid var(--line);margin-top:10px;padding-top:8px;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px}
+  nav.main-nav a{padding:9px 12px}
+  .hd-inner{flex-wrap:wrap}
+  .nav-toggle{display:block;order:2}
+  .hd-tools{order:3;margin-left:auto}
+  .search-box input{width:110px}
+}
+@media(max-width:620px){
+  .sec{padding:40px 0}
+  .hero{padding:32px 0 10px}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .stat b{font-size:18px}
+  .brand small{display:none}
+  .hd-tools .btn-slim{display:none}
+  .ft-grid{grid-template-columns:1fr}
+  .announce a{margin-left:0}
+  .author{flex-direction:row}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 公告条 -->
+<div class="announce" id="announce">
+  <div class="wrap">
+    <span class="tag">官方发布</span>
+    <span class="ti">《帐篷里的深夜食堂》第 3 集上线 · 冬季“露营萌宠挑战赛”报名开启 · 创作者投稿通道新增高清下载规范</span>
+    <a href="#news">查看全部更新 →</a>
+  </div>
+</div>
+
+<!-- 页头（随公告条一同吸顶） -->
+<div class="header-host">
+  <header class="site-header">
+    <div class="wrap hd-inner">
+      <a class="brand" href="#top" aria-label="摸他的小帐篷官网首页">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 8L8 54h48z" fill="#f2e6c9"/>
+            <path d="M32 22l-11 26h22z" fill="#c96a3d"/>
+            <circle cx="46" cy="20" r="4" fill="#7d9a68"/>
+          </svg>
+        </span>
+        <span>
+          <b>摸他的小帐篷</b>
+          <small>MAOTA TENT · 萌宠帐篷影像</small>
+        </span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#focus">精选视频</a></li>
+          <li><a href="#features">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#board">榜单</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助</a></li>
+        </ul>
+      </nav>
+      <div class="hd-tools">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索帐篷视频 / 萌宠作者" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button type="button" class="btn-slim" id="submitBtn">投稿入口</button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="wrap"><div class="search-feedback" id="searchFeedback"></div></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="kicker">官方官网 · 原创高清视频品牌</span>
+        <h1 id="hero-title">摸他的小帐篷，<em>一场人与萌宠的户外影像实验</em></h1>
+        <p class="hero-lead">作为深耕萌宠与帐篷生活方式的视频品牌，我们把镜头交给好奇心最旺盛的它们。</p>
+        <p class="hero-intro">摸他的小帐篷是一家专注“萌宠 × 户外帐篷”真实记录的原创视频企业。我们相信，当猫咪和狗狗钻进一顶小帐篷，日常就变成了故事。官网持续收录创作者的高清原创作品，搭建值得信赖的内容生态，陪伴每一个愿意记录的人。</p>
+        <div class="hero-stats">
+          <div class="stat"><b data-count="1260">0</b><span>原创视频累计</span></div>
+          <div class="stat"><b data-count="86">0</b><span>入驻创作者 / 位</span></div>
+          <div class="stat"><b data-count="2400">0</b><span>社区日均播放 / 万</span></div>
+        </div>
+        <div class="hero-actions">
+          <button type="button" class="btn-solid" id="heroPlay">立即观看精选</button>
+          <button type="button" class="btn-ghost" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 720'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23a8c49a'/%3E%3Cstop offset='1' stop-color='%23e8e2cd'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='720' fill='url(%23sky)'/%3E%3Ccircle cx='640' cy='130' r='72' fill='%23f7f2e6' opacity='.85'/%3E%3Cpath d='M0 520c120-40 220-8 320-46s240-60 480-20v266H0z' fill='%237d9a68' opacity='.7'/%3E%3Cpath d='M0 590c160-24 260 16 380-10s260-40 420-6v146H0z' fill='%233f6b4f'/%3E%3Cpath d='M400 250L210 592h380z' fill='%23f2e6c9'/%3E%3Cpath d='M400 250L330 592h140z' fill='%23c96a3d'/%3E%3Cpath d='M400 250l40 342h-80z' fill='%23e8a67e'/%3E%3Cpath d='M210 592l-58 62h116z' fill='%232c4d38'/%3E%3Cpath d='M590 592l-58 62h116z' fill='%232c4d38'/%3E%3Cg fill='%23fffdf8'%3E%3Cellipse cx='330' cy='614' rx='46' ry='20'/%3E%3Cellipse cx='470' cy='618' rx='40' ry='18'/%3E%3C/g%3E%3Ccircle cx='330' cy='596' r='16' fill='%2322281f' opacity='.8'/%3E%3Ccircle cx='470' cy='600' r='14' fill='%2322281f' opacity='.8'/%3E%3Cg stroke='%232c4d38' stroke-width='4' fill='none' opacity='.45'%3E%3Cpath d='M120 620c30-26 66-26 96 0'/%3E%3Cpath d='M600 640c24-20 52-20 76 0'/%3E%3C/g%3E%3C/svg%3E" alt="黄昏草地上搭着一顶橙边小帐篷，两只萌宠趴在帐篷边的场景" width="800" height="720">
+        <figcaption class="hero-badge"><span class="dot"></span>本周主推 ·《晚风里的第一顶小帐篷》</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section class="sec" id="about" aria-labelledby="about-title">
+    <div class="wrap analysis">
+      <div class="sec-head">
+        <div class="t">
+          <h2 id="about-title">摸他的小帐篷：为什么我们选择用视频记录萌宠与帐篷</h2>
+          <p>一个视频品牌官网对关键词的完整解释，也是我们持续运营的方法论。</p>
+        </div>
+      </div>
+      <h3 data-n="1">关键词的字面与温度：摸、他的、小帐篷</h3>
+      <p>“摸他的小帐篷”这个名字带着一点调侃，也带着很强的画面感。我们把它拆成三部分来看：<strong>“摸”</strong>是动作，是最直接的亲近与好奇；<strong>“他的”</strong>指向一种轻微的情境代入，仿佛镜头外有人正在注视；<strong>“小帐篷”</strong>则是这场亲近发生的物理场景。它不是宏大户外叙事，而是一顶恰好能容纳一只猫或一只狗的小帐篷。作为品牌方，我们把这个关键词理解为“以小空间承接大情感”的内容母题。官网上的每一支原创视频，都围绕这个母题展开：有人把帐篷搭在阳台，有人搭在郊外草坡，有人干脆搭在客厅地板上；只要萌宠钻进去，故事就成立了。</p>
+
+      <h3 data-n="2">从露营热到萌宠日常：垂直领域的内容机会</h3>
+      <p>过去几年，帐篷从专业露营装备变成了生活道具，出现在阳台、露台、客厅与儿童房。与此同时，宠物内容始终是视频平台里最稳定的品类之一。我们判断，这两条线的交汇处存在一个尚未被充分开发的垂直领域：<strong>萌宠帐篷生活记录</strong>。它既保留了户外影像的质感，又具备日常内容的亲近感；既能承载攻略与测评，也能容纳情感与治愈。于是，“摸他的小帐篷”作为品牌正式成立，以视频为核心，围绕帐篷搭建教程、宠物帐篷适应观察、宠物户外装备测评、帐篷里的深夜治愈影像四个方向持续产出。我们不做泛宠物内容，而是把一个小切口做深、做透，形成可被检索、值得信赖的内容资产。</p>
+
+      <h3 data-n="3">创作者、社区与内容生态：一个平台如何持续生长</h3>
+      <p>关键词可以有热度起伏，但内容生态需要长期结构。我们在官网中把创作者放在显眼位置：每位入驻作者都拥有完整档案，记录擅长领域、作品数与粉丝数；他们的视频会进入精选、专题、榜单三条不同的分发链路。社区层面，我们开放投稿入口、投票与评论，鼓励用户上传自己的帐篷故事，也鼓励他们指出我们做得不好的地方。品牌不是单向广播，而是<strong>用户至上</strong>的协作系统。为了保障品质，我们建立了清晰的高清上传规范与正版素材声明，所有官方发布内容均标注来源与授权方式。这些看似繁琐的规则，正是“摸他的小帐篷”能够在细分领域里积累口碑的原因。</p>
+
+      <h3 data-n="4">行业观察与未来：把帐篷做成一扇小窗户</h3>
+      <p>从行业观察角度看，宠物视频正在从“萌”向“陪伴”迁移，用户不再满足于十五秒的可爱，而是愿意花更长时间看一段真实的关系。帐篷恰好提供了一个天然的叙事容器：它是边界，也是庇护；是场景，也是情绪。未来一年，我们会继续投入原创高清内容，推进城市探索系列与季节限定企划，同时完善创作者成长体系，让新人有更多被看见的机会。我们希望这个名字最终指向的不只是关键词本身，而是一种温和的观看方式——蹲下来，掀开帐帘，看看他在里面做什么。<strong>真实、温暖、有力量</strong>，这是我们给品牌定下的三个词，也是每一帧画面的标准。</p>
+    </div>
+  </section>
+
+  <!-- 精选视频（焦点 + 文字列表） -->
+  <section class="sec" id="focus" aria-labelledby="focus-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <h2 id="focus-title">精选视频：摸他的小帐篷官网本周重点内容</h2>
+          <p>一个重点大图与一组文字条目，兼顾观看与检索。</p>
+        </div>
+        <a class="more" href="#board">查看完整榜单 →</a>
+      </div>
+      <div class="focus-grid">
+        <article class="card focus-main">
+          <div class="thumb">
+            <span class="badge-play">12:40</span>
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%232c3f31'/%3E%3Ccircle cx='650' cy='90' r='46' fill='%23f2e6c9' opacity='.9'/%3E%3Cpath d='M0 340c140-30 250 10 380-14s280-46 420-8v132H0z' fill='%233f6b4f'/%3E%3Cpath d='M400 130L200 380h400z' fill='%23e8e2cd'/%3E%3Cpath d='M400 130L310 380h180z' fill='%23c96a3d'/%3E%3Cg fill='%23f7f2e6'%3E%3Cellipse cx='320' cy='390' rx='54' ry='22'/%3E%3C/g%3E%3Ccircle cx='320' cy='368' r='18' fill='%2322281f'/%3E%3Cg stroke='%23f2e6c9' stroke-width='3' fill='none' opacity='.5'%3E%3Cpath d='M560 380c22-18 48-18 70 0'/%3E%3C/g%3E%3C/svg%3E" alt="夜色下橙边帐篷亮着暖光，一只白猫趴在帐前垫子上的视频封面" width="800" height="450">
+          </div>
+          <div class="card-body">
+            <div class="meta-line">
+              <span class="tag">治愈影像</span>
+              <span class="tag clay">本周主推</span>
+              <span>作者：山野小帐</span>
+            </div>
+            <h3>晚风里的第一顶小帐篷：白猫「豆沙」的第一次露营夜</h3>
+            <p>从搭帐篷到豆沙试探性钻进去，全程一镜到底。我们在郊外草坡待到天黑，记录它从警惕到打呼噜的全过程。视频后半段附帐篷固定要点与猫咪保暖垫的实测对比，适合第一次带猫外出的用户参考。</p>
+            <div class="meta-line">
+              <span>播放 38.6 万</span><span>点赞 2.1 万</span><span>收藏 8600</span>
+            </div>
+            <div class="actions">
+              <button type="button" class="act js-like" data-count="21000">♡ 点赞 <span class="num">2.1万</span></button>
+              <button type="button" class="act js-fav">☆ 收藏</button>
+              <button type="button" class="act js-comment">💬 评论</button>
+              <button type="button" class="act js-copy" data-copy="晚风里的第一顶小帐篷">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <ul class="vlist">
+          <li class="vitem">
+            <h3>狗狗「阿根」的帐篷适应训练：第 1 天到第 7 天</h3>
+            <p class="desc">用七天时间做一组小型行为观察，每天五分钟，记录柯基从拒绝进帐到主动守门的全过程，附口令与奖励节奏。</p>
+            <div class="meta-line"><span class="tag">经验分享</span><span>作者：阿根的家</span><span>播放 12.4 万</span></div>
+            <div class="actions">
+              <button type="button" class="act js-like" data-count="8600">♡ 点赞 <span class="num">8600</span></button>
+              <button type="button" class="act js-fav">☆ 收藏</button>
+            </div>
+          </li>
+          <li class="vitem">
+            <h3>三百元以内的萌宠小帐篷怎么挑：五款横向测评</h3>
+            <p class="desc">从面料、帐杆、透气与清洁四个维度实测，给出不同体型的选购建议，测评过程未接受任何品牌赞助。</p>
+            <div class="meta-line"><span class="tag">深度测评</span><span>作者：装备轻语</span><span>播放 9.7 万</span></div>
+            <div class="actions">
+              <button type="button" class="act js-like" data-count="5400">♡ 点赞 <span class="num">5400</span></button>
+              <button type="button" class="act js-fav">☆ 收藏</button>
+            </div>
+          </li>
+          <li class="vitem">
+            <h3>阳台两平米也能搭帐篷：城市探索者的微型营地</h3>
+            <p class="desc">在出租屋阳台搭出一个猫咪观景帐，材料清单与安全细节全部公开，适合没有院子也想记录的用户。</p>
+            <div class="meta-line"><span class="tag">城市探索</span><span>作者：租屋研究所</span><span>播放 7.2 万</span></div>
+            <div class="actions">
+              <button type="button" class="act js-like" data-count="3900">♡ 点赞 <span class="num">3900</span></button>
+              <button type="button" class="act js-fav">☆ 收藏</button>
+            </div>
+          </li>
+          <li class="vitem">
+            <h3>剪辑思路拆解：如何把一段普通宠物素材剪成治愈短片</h3>
+            <p class="desc">从选帧、配乐到环境声保留，完整展示一条三分钟短片的剪辑路径，含脚本灵感与标题建议。</p>
+            <div class="meta-line"><span class="tag">创作幕后</span><span>作者：剪辑阿鹿</span><span>播放 6.5 万</span></div>
+            <div class="actions">
+              <button type="button" class="act js-like" data-count="3100">♡ 点赞 <span class="num">3100</span></button>
+              <button type="button" class="act js-fav">☆ 收藏</button>
+            </div>
+          </li>
+          <li class="vitem">
+            <h3>帐篷里的深夜食堂：给猫做一份温热的鸡胸肉</h3>
+            <p class="desc">夜间暖光下的烹饪记录，顺手观察猫咪对气味的反应，节奏很慢，适合睡前播放。</p>
+            <div class="meta-line"><span class="tag">美食烹饪</span><span>作者：山野小帐</span><span>播放 5.8 万</span></div>
+            <div class="actions">
+              <button type="button" class="act js-like" data-count="2700">♡ 点赞 <span class="num">2700</span></button>
+              <button type="button" class="act js-fav">☆ 收藏</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="sec feature-sec" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <h2 id="features-title">专题企划：摸他的小帐篷品牌原创企划</h2>
+          <p>三个正在进行中的专题，每个都按季度持续更新。</p>
+        </div>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ft-top">
+            <h3>冬季露营萌宠挑战赛</h3>
+            <span class="status live">更新中</span>
+          </div>
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%23dfe8d2'/%3E%3Cpath d='M0 200c90-24 160 8 240-8s150-24 240-6v84H0z' fill='%23a8c49a'/%3E%3Cpath d='M240 60L120 210h240z' fill='%23f7f2e6'/%3E%3Cpath d='M240 60L180 210h120z' fill='%235a6e8c'/%3E%3Ccircle cx='130' cy='70' r='22' fill='%23f2e6c9'/%3E%3Cg fill='%23fff'%3E%3Cellipse cx='240' cy='220' rx='40' ry='15'/%3E%3C/g%3E%3C/svg%3E" alt="雪地与冷色调帐篷组成的冬季挑战赛专题头图" width="480" height="270">
+          <p>面向所有创作者的季度比赛，主题是“让萌宠在冬天也愿意钻进帐篷”。报名后上传作品，参与社区投票。</p>
+          <ul>
+            <li>投稿要求：3 分钟以上原创高清视频</li>
+            <li>评审维度：真实记录、画面品质、互动口碑</li>
+            <li>奖励：首页推荐位与创作扶持金</li>
+          </ul>
+          <button type="button" class="btn-slim js-submit">报名参与</button>
+        </article>
+
+        <article class="feature">
+          <div class="ft-top">
+            <h3>帐篷里的深夜食堂</h3>
+            <span class="status live">更新中</span>
+          </div>
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Crect width='480' height='270' fill='%2322281f'/%3E%3Cpath d='M240 40L100 250h280z' fill='%233f6b4f'/%3E%3Cpath d='M240 40L196 250h88z' fill='%23c96a3d'/%3E%3Ccircle cx='240' cy='205' r='34' fill='%23f2e6c9' opacity='.9'/%3E%3Ccircle cx='240' cy='205' r='20' fill='%23e8a67e'/%3E%3Cg stroke='%23e8e2cd' stroke-width='2' fill='none' opacity='.4'%3E%3Cpath d='M170 110c10-14 26-14 36 0'/%3E%3Cpath d='M280 100c10-14 26-14 36 0'/%3E%3C/g%3E%3C/svg%3E" alt="深夜暖光灯下帐篷内小锅与猫影的专题插画" width="480" height="270">
+          <p>一档慢节奏美食记录，在帐篷里给宠物做一顿热食。我们控制火源，也控制节奏，让它成为睡前可看的节目。</p>
+          <ul>
+            <li>已上线：鸡胸肉、南瓜泥、鱼汤三集</li>
+            <li>每集附安全提示与食材清单</li>
+            <li>开放用户投稿“我家的深夜食堂”</li>
+          </ul>
+          <button type="button" class="btn-slim js-comment">参与讨论</button>
+        </article>
+
+        <article class="feature">
+          <div class="ft-top">
+            <h3>城市微营地计划</h3>
+            <span class="status plan">筹备中</span>
+          </div>
+          <p>把帐篷搭进城市：阳台、天台、公园角落。我们走访十个城市，记录普通人如何在有限空间里为宠物留一块小天地。</p>
+          <ul>
+            <li>首批城市：杭州、成都、青岛、厦门</li>
+            <li>内容形式：街采 + 实搭 + 作者访谈</li>
+            <li>预计上线：2027 年春季</li>
+          </ul>
+          <p style="font-size:13px;color:#7b846f">如果你有自己的城市营地故事，欢迎通过投稿入口联系我们。</p>
+          <button type="button" class="btn-slim js-submit">说出你的故事</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作者矩阵 -->
+  <section class="sec" id="authors" aria-labelledby="authors-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <h2 id="authors-title">创作者矩阵：摸他的小帐篷社区的核心作者</h2>
+          <p>他们用镜头证明，小帐篷里可以发生很多事。</p>
+        </div>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar av1" aria-hidden="true">山</div>
+          <div class="info">
+            <h3>山野小帐</h3>
+            <div class="field">萌宠户外 · 治愈影像</div>
+            <p>常驻杭州的独立创作者，擅长在天黑前后拍摄暖光场景。她养的橘猫“豆沙”是账号常驻主角，作品节奏慢、环境声干净。坚持不使用摆拍道具，所有反应都来自宠物自己的选择。</p>
+            <div class="nums"><span>作品 148</span><span>粉丝 26.3 万</span></div>
+            <button type="button" class="link-author js-author" data-author="山野小帐">查看作者档案</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar av2" aria-hidden="true">阿</div>
+          <div class="info">
+            <h3>阿根的家</h3>
+            <div class="field">行为观察 · 实用技巧</div>
+            <p>养了四只柯基，专注宠物行为适应训练。视频偏向步骤化，喜欢用七天、三十天这样的周期做记录。他相信耐心比装备重要，也因此积累了大量新手用户的口碑推荐。</p>
+            <div class="nums"><span>作品 96</span><span>粉丝 18.7 万</span></div>
+            <button type="button" class="link-author js-author" data-author="阿根的家">查看作者档案</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar av3" aria-hidden="true">轻</div>
+          <div class="info">
+            <h3>装备轻语</h3>
+            <div class="field">深度测评 · 行业观察</div>
+            <p>前户外用品买手，现做独立测评。擅长把参数讲成人话，也敢指出产品缺陷。他坚持自购样品，拒绝品牌送测，是社区里公认的“值得信赖”声音。</p>
+            <div class="nums"><span>作品 73</span><span>粉丝 12.1 万</span></div>
+            <button type="button" class="link-author js-author" data-author="装备轻语">查看作者档案</button>
+          </div>
+        </article>
+
+        <article class="author">
+          <div class="avatar av4" aria-hidden="true">鹿</div>
+          <div class="info">
+            <h3>剪辑阿鹿</h3>
+            <div class="field">创作幕后 · 教程干货</div>
+            <p>影视后期出身，长期拆解宠物视频的剪辑方法。她的教程强调“先有情绪再谈技巧”，会把完整工程结构展示给观众，适合希望提升作品完成度的创作者。</p>
+            <div class="nums"><span>作品 61</span><span>粉丝 9.8 万</span></div>
+            <button type="button" class="link-author js-author" data-author="剪辑阿鹿">查看作者档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 + 时间线 -->
+  <section class="sec" id="story" aria-labelledby="story-title">
+    <div class="wrap story-wrap">
+      <div class="story-visual">
+        <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'%3E%3Crect width='400' height='500' fill='%23c96a3d'/%3E%3Ccircle cx='300' cy='110' r='56' fill='%23e8a67e'/%3E%3Cpath d='M0 360c80-24 140 8 200-6s130-20 200-4v150H0z' fill='%233f6b4f'/%3E%3Cpath d='M200 130L80 390h240z' fill='%23f7f2e6'/%3E%3Cpath d='M200 130L150 390h100z' fill='%23e8e2cd'/%3E%3Cg fill='%23f7f2e6'%3E%3Cellipse cx='200' cy='420' rx='52' ry='18'/%3E%3C/g%3E%3Ccircle cx='200' cy='398' r='16' fill='%2322281f'/%3E%3C/svg%3E" alt="橙色天幕下米白帐篷的品牌故事配图" width="400" height="500">
+      </div>
+      <div>
+        <div class="sec-head" style="margin-bottom:22px">
+          <div class="t">
+            <h2 id="story-title">品牌故事：一顶帐篷如何变成我们的官网</h2>
+            <p>摸他的小帐篷从一个家庭影像项目，走到今天的垂直平台。</p>
+          </div>
+        </div>
+        <ul class="timeline">
+          <li>
+            <b>2021 · 起点</b>
+            <h3>客厅里的第一顶宠物小帐篷</h3>
+            <p>团队创始人在客厅给家里的猫搭了一顶不到两百元的小帐篷，随手拍下的三分钟视频意外获得大量转发。那一天我们意识到，真实比精致更有力量。</p>
+          </li>
+          <li>
+            <b>2023 · 成长</b>
+            <h3>从个人账号到内容品牌</h3>
+            <p>随着投稿增多，我们决定不再只做一个账号，而是搭建一个可以容纳更多创作者的内容生态。品牌名沿用最初视频的标题，作为对真实记录的承诺。</p>
+          </li>
+          <li>
+            <b>2025 · 深耕</b>
+            <h3>建立高清规范与作者档案</h3>
+            <p>面对快速增长的素材量，我们推出上传下载规范与正版声明，并为每位作者建立档案。品质优先于数量，是我们与创作者共同认可的底线。</p>
+          </li>
+          <li>
+            <b>2026 · 持续运营</b>
+            <h3>官网升级与社区共创</h3>
+            <p>新版官网整合了精选、专题、榜单与帮助中心，让检索更直接。比赛、报名、投票等共创机制也同步上线，我们希望这里是长期可用的社区，而不是一次性展览。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section class="sec" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <h2 id="reviews-title">用户口碑：社区成员如何评价摸他的小帐篷</h2>
+          <p>来自真实用户的反馈，有赞美，也有建议。</p>
+        </div>
+      </div>
+      <div class="reviews">
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <q>第一次带猫去露营前，我把《豆沙的第一次露营夜》看了三遍。里面保暖垫的对比很实用，照着准备之后我家猫真的没有应激，感谢这个平台。<span class="who"><i>晴</i>@小满的猫 12 月 1 日</span></q>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★☆</div>
+          <q>测评中立这点很难得。作为买过三顶帐篷的过来人，装备轻语指出的透气问题我也遇到过，希望后面能多拍一些大狗体型的适配。<span class="who"><i>磊</i>@北岸 11 月 29 日</span></q>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <q>剪辑教程帮了大忙，我以前只会拍不会剪，跟着阿鹿的拆解做完第一条，播放量翻了几倍。官网的投稿入口也很清楚。<span class="who"><i>游</i>@慢慢拍 11 月 27 日</span></q>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★☆</div>
+          <q>内容真的很治愈，不过我建议首页再增加一个按宠物类型筛选的功能，现在猫和狗搜起来有点混。<span class="who"><i>可</i>@柴柴有鱼 11 月 25 日</span></q>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <q>城市微营地那个企划我一直在等，阳台党终于有纪录片看了。希望上线之后能开放普通用户上传自己家的小营地。<span class="who"><i>阿</i>@十点零七 11 月 22 日</span></q>
+        </div>
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <q>参与过冬季挑战赛，评审反馈很认真，不是随便点个赞。能看到自己的作品出现在官网首页，比拿奖还开心。<span class="who"><i>云</i>@山间信号 11 月 20 日</span></q>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section class="sec" id="board" aria-labelledby="board-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <h2 id="board-title">数据榜单：摸他的小帐篷热门与新人之选</h2>
+          <p>按过去三十天的真实播放、收藏与口碑综合生成。</p>
+        </div>
+      </div>
+      <div class="board-grid">
+        <div class="board">
+          <h3><span class="ico">🔥</span>热度榜 · 帐篷视频</h3>
+          <ol>
+            <li><span class="rank">1</span>晚风里的第一顶小帐篷<span class="bx">38.6 万</span></li>
+            <li><span class="rank">2</span>阿根的帐篷七日训练<span class="bx">12.4 万</span></li>
+            <li><span class="rank">3</span>五款小帐篷横向测评<span class="bx">9.7 万</span></li>
+            <li><span class="rank">4</span>阳台两平米微型营地<span class="bx">7.2 万</span></li>
+            <li><span class="rank">5</span>把普通素材剪成治愈片<span class="bx">6.5 万</span></li>
+          </ol>
+        </div>
+        <div class="board">
+          <h3><span class="ico">🌱</span>新人榜 · 本月作者</h3>
+          <ol>
+            <li><span class="rank">1</span>格子间养猫<span class="bx">+342%</span></li>
+            <li><span class="rank">2</span>顶楼的风<span class="bx">+286%</span></li>
+            <li><span class="rank">3</span>一只叫汤圆的狗<span class="bx">+231%</span></li>
+            <li><span class="rank">4</span>手作帐篷铺<span class="bx">+198%</span></li>
+            <li><span class="rank">5</span>凌晨三点拍猫<span class="bx">+164%</span></li>
+          </ol>
+        </div>
+        <div class="board">
+          <h3><span class="ico">💬</span>口碑榜 · 用户推荐</h3>
+          <ol>
+            <li><span class="rank">1</span>装备轻语 · 测评不接赞助<span class="bx">98%</span></li>
+            <li><span class="rank">2</span>山野小帐 · 画面与真实并重<span class="bx">96%</span></li>
+            <li><span class="rank">3</span>剪辑阿鹿 · 教程可复现<span class="bx">95%</span></li>
+            <li><span class="rank">4</span>阿根的家 · 步骤清晰<span class="bx">93%</span></li>
+            <li><span class="rank">5</span>投稿反馈 · 响应及时<span class="bx">90%</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作伙伴 -->
+  <section class="sec" id="news" aria-labelledby="news-title">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head">
+          <div class="t">
+            <h2 id="news-title">企业动态：摸他的小帐篷官方发布</h2>
+            <p>平台规则、内容上线与合作信息。</p>
+          </div>
+        </div>
+        <ul class="news-list">
+          <li>
+            <time>2026-11-28</time>
+            <div class="nt">冬季露营萌宠挑战赛开启报名
+              <small>面向所有创作者开放，投稿即视为同意原创与正版约定，评审结果将在官网公示。</small>
+            </div>
+          </li>
+          <li>
+            <time>2026-11-20</time>
+            <div class="nt">高清上传与下载规范更新
+              <small>新增 4K 素材的码率建议与音频标准，作者可在帮助中心查看完整说明。</small>
+            </div>
+          </li>
+          <li>
+            <time>2026-11-12</time>
+            <div class="nt">《帐篷里的深夜食堂》第 3 集上线
+              <small>本期走进一位养了六只猫的用户家里，记录一次夜间投喂与帐篷观察。</small>
+            </div>
+          </li>
+          <li>
+            <time>2026-10-30</time>
+            <div class="nt">社区投票功能正式启用
+              <small>专题与比赛的入围作品将由用户投票与编辑评审共同决定，结果保持公开。</small>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <aside class="partner-box">
+        <h3>合作品牌与伙伴</h3>
+        <p>我们与关注宠物友好的品牌一起，推动真实、温暖的影像记录。</p>
+        <div class="partner-grid">
+          <div class="partner">山野装备实验室</div>
+          <div class="partner">小院宠物生活馆</div>
+          <div class="partner">慢行户外影像</div>
+          <div class="partner">城市动物友好计划</div>
+          <div class="partner">轻语摄影器材</div>
+          <div class="partner">本地创作者联盟</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec faq-sec" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <h2 id="faq-title">帮助中心：关于摸他的小帐篷官网的常见问题</h2>
+          <p>投稿、下载、授权与社区规则，都在这里。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>如何向摸他的小帐篷投稿？</summary>
+          <p>点击页面顶部的“投稿入口”，填写作者昵称、作品标题与视频说明即可提交。我们接受萌宠帐篷生活记录、装备测评、搭建攻略与情感影像四类内容，提交后三个工作日内会收到编辑反馈。</p>
+        </details>
+        <details class="faq">
+          <summary>平台对视频画质有什么要求？</summary>
+          <p>建议上传 1080P 及以上清晰度，画面稳定、环境声完整。4K 素材可参考帮助中心的高清规范，码率与音频标准都有明确说明，避免二次压缩造成画质损失。</p>
+        </details>
+        <details class="faq">
+          <summary>作品版权归属如何界定？</summary>
+          <p>创作者保留作品著作权，授权摸他的小帐篷在官网与官方账号进行展示与推荐。我们坚持原创与正版，不接收搬运、拼接或未授权的素材。如需商用合作，会另行签署协议。</p>
+        </details>
+        <details class="faq">
+          <summary>参加比赛需要满足什么条件？</summary>
+          <p>报名者需为平台注册创作者，作品为本人原创且时长不少于三分钟。同一作品不可重复参赛，投票阶段禁止刷票，一经核实将取消资格。</p>
+        </details>
+        <details class="faq">
+          <summary>带宠物进帐篷需要注意什么？</summary>
+          <p>请确保帐篷通风、固定牢靠，避免使用明火与高温设备。首次进入建议短时观察，准备熟悉的垫子与饮用水。户外场景需注意驱虫与牵引，遵守当地公园规定。</p>
+        </details>
+        <details class="faq">
+          <summary>能否下载官网上的视频用于二次创作？</summary>
+          <p>未经作者与平台书面许可，不得下载后用于商业用途。学习与评论目的的引用请标注作者与来源，并保留原链接。我们提供官方分享按钮，方便传播而不损害作者权益。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <b>摸他的小帐篷</b>
+        <p>专注萌宠与帐篷生活方式的原创视频品牌。我们以真实记录为核心，持续运营高品质内容生态，为创作者与用户搭建值得信赖的社区平台。官方网站版权所有，内容未经授权不得转载。</p>
+      </div>
+      <div class="ft-col">
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#focus">精选视频</a></li>
+          <li><a href="#features">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#board">数据榜单</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#about">品牌解析</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#faq">投稿规范</a></li>
+          <li><a href="#features">比赛报名</a></li>
+          <li><a href="#faq">版权声明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <span>© 2021–2026 摸他的小帐篷 官方网站 · 版权所有 · 持续运营中</span>
+      <span>浙ICP备2026120101号-1 · 网络文化经营许可 · 用户至上</span>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 通用弹窗 -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p class="sub" id="modalSub">填写基本信息，编辑会在三个工作日内回复。</p>
+    <div id="modalBody">
+      <label>作者昵称
+        <input type="text" id="mName" placeholder="例如：山野小帐">
+      </label>
+      <label>作品标题
+        <input type="text" id="mTitle" placeholder="例如：晚风里的第一顶小帐篷">
+      </label>
+      <label>作品说明
+        <textarea id="mDesc" placeholder="简单介绍拍摄场景与萌宠情况"></textarea>
+      </label>
+    </div>
+    <div class="modal-actions">
+      <button type="button" class="btn-ghost" id="modalCancel">取消</button>
+      <button type="button" class="btn-solid" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2100);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 980){
+      mainNav.classList.remove('open');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchFeedback = document.getElementById('searchFeedback');
+  function doSearch(){
+    var kw = searchInput.value.trim();
+    if(!kw){
+      searchFeedback.textContent = '请输入关键词，例如“帐篷”“柯基”“测评”。';
+      return;
+    }
+    searchFeedback.textContent = '正在为“' + kw + '”寻找相关视频与创作者…… 已定位到精选与作者板块。';
+    var target = document.getElementById('focus');
+    if(target){
+      target.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+    toast('已按“' + kw + '”筛选相关内容');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 & 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.js-like');
+    if(like){
+      var base = parseInt(like.getAttribute('data-count'), 10) || 0;
+      var on = like.classList.toggle('on');
+      var numEl = like.querySelector('.num');
+      var now = on ? base + 1 : base;
+      if(numEl){
+        numEl.textContent = now >= 10000 ? (now/10000).toFixed(1) + '万' : now;
+      }
+      like.firstChild.textContent = on ? '♥ 已赞 ' : '♡ 点赞 ';
+      toast(on ? '感谢点赞，已记录你的喜欢' : '已取消点赞');
+      return;
+    }
+    var fav = e.target.closest('.js-fav');
+    if(fav){
+      var f = fav.classList.toggle('on');
+      fav.textContent = f ? '★ 已收藏' : '☆ 收藏';
+      toast(f ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.js-copy');
+    if(copyBtn){
+      var text = '摸他的小帐篷 · ' + (copyBtn.getAttribute('data-copy') || '精选视频');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('链接已复制到剪贴板');
+        }).catch(function(){
+          toast('复制失败，请手动分享');
+        });
+      }else{
+        toast('链接已生成：' + text);
+      }
+      return;
+    }
+    var commentBtn = e.target.closest('.js-comment');
+    if(commentBtn){
+      openModal('参与讨论', '说说你带宠物进帐篷的经历，我们会挑选优质留言在官网展示。', false);
+      return;
+    }
+    var submitTrigger = e.target.closest('.js-submit');
+    if(submitTrigger){
+      openModal('投稿入口', '填写基本信息，编辑会在三个工作日内回复。', true);
+      return;
+    }
+    var authorBtn = e.target.closest('.js-author');
+    if(authorBtn){
+      var name = authorBtn.getAttribute('data-author') || '创作者';
+      openModal(name + ' · 作者档案', name + ' 已通过平台认证，作品持续更新中。如需合作，请通过投稿入口留言。', false);
+      return;
+    }
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalSub = document.getElementById('modalSub');
+  var modalBody = document.getElementById('modalBody');
+  var isSubmitMode = true;
+  function openModal(title, sub, showForm){
+    modalTitle.textContent = title;
+    modalSub.textContent = sub;
+    isSubmitMode = !!showForm;
+    modalBody.style.display = showForm ? 'block' : 'none';
+    document.getElementById('modalOk').textContent = showForm ? '提交' : '知道了';
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    if(isSubmitMode){
+      var name = document.getElementById('mName').value.trim();
+      var title = document.getElementById('mTitle').value.trim();
+      if(!name || !title){
+        toast('请填写昵称与作品标题');
+        return;
+      }
+      toast('投稿已提交，编辑会尽快联系你');
+      document.getElementById('mName').value = '';
+      document.getElementById('mTitle').value = '';
+      document.getElementById('mDesc').value = '';
+      closeModal();
+    }else{
+      closeModal();
+    }
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 顶部投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '填写基本信息，编辑会在三个工作日内回复。', true);
+  });
+
+  /* 分享 */
+  function sharePage(){
+    var shareText = '摸他的小帐篷 · 萌宠与户外帐篷生活影像';
+    if(navigator.share){
+      navigator.share({title: document.title, text: shareText}).catch(function(){});
+    }else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(shareText).then(function(){
+        toast('分享文案已复制');
+      }).catch(function(){
+        toast('可复制标题：' + shareText);
+      });
+    }else{
+      toast('可复制标题：' + shareText);
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', sharePage);
+
+  /* 首屏立即观看 */
+  document.getElementById('heroPlay').addEventListener('click', function(){
+    document.getElementById('focus').scrollIntoView({behavior:'smooth', block:'start'});
+    toast('已定位到本周主推视频');
+  });
+
+  /* 数据数字滚动 */
+  var stats = document.querySelectorAll('.stat b[data-count]');
+  var counted = false;
+  function runCount(){
+    if(counted) return;
+    counted = true;
+    stats.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+      var start = performance.now();
+      var dur = 1100;
+      function step(t){
+        var p = Math.min((t - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        var v = Math.floor(target * eased);
+        el.textContent = target >= 1000 ? v.toLocaleString('en-US') : v;
+        if(p < 1) requestAnimationFrame(step);
+        else el.textContent = target >= 1000 ? target.toLocaleString('en-US') : target;
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  var hero = document.querySelector('.hero');
+  if('IntersectionObserver' in window && hero){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting) runCount();
+      });
+    }, {threshold:.3});
+    io.observe(hero);
+  }else{
+    runCount();
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
